@@ -1,6 +1,9 @@
+import java.util.ArrayList;
+
 import javax.swing.JOptionPane;
 
 public class TimeklaVietne {
+	
 	static final String Fails = "lietotaji.txt";
 
 	public static void main(String[] args) {
@@ -16,11 +19,10 @@ public class TimeklaVietne {
 				strada=false;
 				
 			}else if(izvele.equals("Administrators")){
-
-			}else if(izvele.equals("Apmekletajs")){
-				
+				//adminIenaksana();
+			}else if(izvele.equals("Apmekletajs")) {
+				//apmekletajaIzvele();
 			}
 		}
-	}
-
+}
 }
