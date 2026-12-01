@@ -25,8 +25,7 @@ public class VietnesApmekletajs {
     }
 
     public boolean parbauditAutorizaciju(String ievaditaisVards, String ievaditaParole) {
-        return vards.equals(ievaditaisVards.trim()) &&
-               parole.equals(ievaditaParole.trim());
+        return vards.equals(ievaditaisVards.trim()) && parole.equals(ievaditaParole.trim());
     }
 
     public String apraksts() {
