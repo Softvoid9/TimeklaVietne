@@ -1,6 +1,6 @@
 # Pojekts "Tīmekļa vietne" 
 
-##Projekts ļauj ieiet programma kā apmeklētājs un pievienot publikācijas, apskatīt tās un apskatīt citu apmeklētāju publikācijas
+Projekts ļauj ieiet programma kā apmeklētājs un pievienot publikācijas, apskatīt tās un apskatīt citu apmeklētāju publikācijas
 
 ## Funkcionalitāte
 * Darbs ar `JOptionPane` dialoglogiem un ievades pārbaude.
