@@ -1,5 +1,5 @@
 # Tīmekļa vietne 
-Projekts Java valodā par tēmu **„Tīmekļa vietne”**[cite: 1].
+Projekts Java valodā par tēmu **„Tīmekļa vietne”**.
 
 ## Klašu struktūra (`pakotne1`)
 * `TimeklaVietne` — galvenā klase ar `main` metodi, `JOptionPane` izvēlnēm, ievaddatu validāciju un objektu sarakstu pārvaldību.
