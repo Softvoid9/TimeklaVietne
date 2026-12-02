@@ -7,28 +7,19 @@ public class VietnesApmekletajs {
         this.vards = vards;
         this.parole = parole;
     }
-
-    public String dabutVardus() {
+    public String dabutVardu() {
         return vards;
     }
-
-    public void lietotVards(String vards) {
+    public void lietotVardu(String vards) {
         this.vards = vards;
     }
-
-    public String dabutParole() {
+    public String dabutParoli() {
         return parole;
     }
-
-    public void lietotParole(String parole) {
+    public void lietotParoli(String parole) {
         this.parole = parole;
     }
-
     public boolean parbauditAutorizaciju(String ievaditaisVards, String ievaditaParole) {
-        return vards.equals(ievaditaisVards.trim()) && parole.equals(ievaditaParole.trim());
-    }
-
-    public String apraksts() {
-        return "Vārds: " + vards;
+        return vards.equals(ievaditaisVards.trim()) &&parole.equals(ievaditaParole.trim());
     }
 }
