@@ -1,3 +1,4 @@
+package pakotne1;
 public class VietnesApmekletajs {
 
     private String vards;

@@ -1,3 +1,4 @@
+package pakotne1;
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.File;
@@ -98,7 +99,7 @@ public class TimeklaVietne {
 		}
 
 		for (Apmekletajs user : lietotaji) {
-			if (user.getVardus().equalsIgnoreCase(vards)) {
+			if (user.dabutVardus().equalsIgnoreCase(vards)) {
 				JOptionPane.showMessageDialog(null, "Sads lietotajs jau eksiste!");
 				return;
 			}
@@ -141,7 +142,7 @@ public class TimeklaVietne {
 
 			if (user.parbauditAutorizaciju(vards, parole)) {
 
-				JOptionPane.showMessageDialog(null, "Sveiks, " + user.getVardus() + "!");
+				JOptionPane.showMessageDialog(null, "Sveiks, " + user.dabutVardus() + "!");
 
 				return;
 			}
@@ -155,7 +156,7 @@ public class TimeklaVietne {
 
 			for (Apmekletajs user : lietotaji) {
 
-				rakstitajs.write(user.getVardus() + "|" + user.getParole());
+				rakstitajs.write(user.dabutVardus() + "|" + user.dabutParole());
 
 				rakstitajs.newLine();
 			}
